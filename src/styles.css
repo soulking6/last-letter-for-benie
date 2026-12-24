@@ -41,7 +41,7 @@
   --wax-light: oklch(0.46 0.13 21);
   --wax-dark: oklch(0.24 0.08 16);
   --shadow: oklch(0.08 0.012 40);
-  --paper-texture: url('/__l5e/assets-v1/5c2c7a3c-fa6f-4b9b-8b98-1f2bfb53959b/ivory-paper.png');
+  --paper-texture: url('./assets/ivory-paper.png');
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }

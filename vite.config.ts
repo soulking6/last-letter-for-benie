@@ -1,6 +1,6 @@
-
 import { tanstackStart } from "@tanstack/react-start/plugin/vite";
 import react from "@vitejs/plugin-react";
+import { nitro } from "nitro/vite";
 import { defineConfig } from "vite";
 
 export default defineConfig({
@@ -10,8 +10,5 @@ export default defineConfig({
       "@": new URL("./src", import.meta.url).pathname,
     },
   },
-  plugins: [
-    tanstackStart(),
-    react(),
-  ],
+  plugins: [tanstackStart(), nitro(), react()],
 });
